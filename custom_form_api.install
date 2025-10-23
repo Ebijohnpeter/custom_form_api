@@ -1,0 +1,49 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the Custom Form API module.
+ */
+
+/**
+ * Implements hook_schema().
+ */
+function custom_form_api_schema() {
+  $schema['custom_form_api_data'] = [
+    'description' => 'Stores form submissions from the custom form.',
+    'fields' => [
+      'id' => [
+        'description' => 'Primary Key: Unique ID for each record.',
+        'type' => 'serial',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+      'name' => [
+        'description' => 'Name of the person submitting the form.',
+        'type' => 'varchar',
+        'length' => 255,
+        'not null' => TRUE,
+      ],
+      'email' => [
+        'description' => 'Email address of the person.',
+        'type' => 'varchar',
+        'length' => 255,
+        'not null' => TRUE,
+      ],
+      'message' => [
+        'description' => 'Message text submitted by the user.',
+        'type' => 'text',
+        'not null' => FALSE,
+      ],
+      'created' => [
+        'description' => 'Timestamp of when the record was created.',
+        'type' => 'int',
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+    ],
+    'primary key' => ['id'],
+  ];
+
+  return $schema;
+}

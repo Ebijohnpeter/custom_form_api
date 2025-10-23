@@ -1,0 +1,12 @@
+id: custom_data_resource
+plugin_id: custom_data_resource
+granularity: resource
+configuration:
+  methods:
+    - GET
+    - POST
+  formats:
+    - json
+  authentication:
+    - cookie
+    - basic_auth

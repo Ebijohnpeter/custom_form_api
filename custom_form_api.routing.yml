@@ -1,0 +1,7 @@
+custom_form_api.page:
+  path: '/custom-form-api'
+  defaults:
+    _controller: '\Drupal\custom_form_api\Controller\FormPageController::content'
+    _title: 'Custom Form + API'
+  requirements:
+    _permission: 'access content'

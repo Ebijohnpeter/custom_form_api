@@ -1,0 +1,128 @@
+.responsive-enabled {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.responsive-enabled thead {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.responsive-enabled th,
+.responsive-enabled td {
+  padding: 12px 15px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+.responsive-enabled tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.responsive-enabled tbody tr:hover {
+  background-color: #e0f0ff;
+}
+
+@media screen and (max-width: 768px) {
+  .responsive-enabled thead { display: none; }
+  .responsive-enabled,
+  .responsive-enabled tbody,
+  .responsive-enabled tr,
+  .responsive-enabled td { display: block; width: 100%; }
+  .responsive-enabled tr { margin-bottom: 15px; border-bottom: 2px solid #ddd; }
+  .responsive-enabled td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+  .responsive-enabled td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    width: 45%;
+    padding-left: 5px;
+    font-weight: bold;
+    text-align: left;
+  }
+}
+
+
+/* Form */
+
+/* Custom Form Styles */
+.custom-form-api-form {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  font-family: Arial, sans-serif;
+}
+
+/* Form labels */
+.custom-form-api-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+/* Form input fields */
+.custom-form-api-form input[type="text"],
+.custom-form-api-form input[type="email"],
+.custom-form-api-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Focus effect */
+.custom-form-api-form input[type="text"]:focus,
+.custom-form-api-form input[type="email"]:focus,
+.custom-form-api-form textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+  outline: none;
+}
+
+/* Submit button */
+.custom-form-api-form input[type="submit"],
+.custom-form-api-form button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Hover effect */
+.custom-form-api-form input[type="submit"]:hover,
+.custom-form-api-form button:hover {
+  background-color: #0056b3;
+}
+
+/* Textarea height */
+.custom-form-api-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Error message styling */
+.custom-form-api-form .form-item--error-message {
+  color: #d9534f;
+  font-size: 13px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}

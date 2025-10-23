@@ -1,0 +1,9 @@
+name: 'custom_form_api'
+type: module
+description: 'Provides a form with DB storage and a REST resource that returns/submits JSON.'
+package: Custom
+core_version_requirement: ^10 || ^11
+dependencies:
+  - drupal:rest
+  - drupal:restui
+  - drupal:serialization
